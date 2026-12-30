@@ -20,3 +20,4 @@ sprites/mc_lethal4.spr
 sprites/star01.spr
 models/w3_chicken/v_w3_chicken_v2.mdl
 models/w3_chicken/p_w3_chicken.mdl
+models/player/w3_snowman_v1/w3_snowman_v1.mdl
