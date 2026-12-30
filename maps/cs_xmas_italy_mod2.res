@@ -9,8 +9,6 @@ gfx/env/spaceup.tga
 models/chick.mdl
 models/christmastree.mdl
 models/feather.mdl
-models/lethal/xms_hostie.mdl
-models/lethal/xms_hostiegirl.mdl
 models/smann.mdl
 models/winebottle.mdl
 sound/lethal/xmas/csign.wav
