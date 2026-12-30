@@ -21,7 +21,6 @@ sprites/star01.spr
 models/w3_chicken/v_w3_chicken_v2.mdl
 models/w3_chicken/p_w3_chicken.mdl
 models/w3_chicken/w3_redchick_v1.mdl
-models/w3_chicken/w3_snowman_decor_v1.mdl
 models/player/w3_chickens_v1/w3_chickens_v1.mdl
 models/w3_chicken/w3_goldchick_v1.mdl
 models/w3_chicken/w3_greenchick_v1.mdl
@@ -31,3 +30,9 @@ models/w3_chicken/w3_blackchick_v1.mdl
 models/w3_chicken/w3_giantchick_v1.mdl
 models/w3_chicken/w3_egg_v1.mdl
 models/player/w3_smallchick_v2/w3_smallchick_v2.mdl
+models/w3_chicken/w3_killsnow_v1.mdl
+models/w3_chicken/w3_orangechick_v1.mdl
+models/w3_chicken/w3_hostchick_v1.mdl
+models/w3_chicken/w3_rainbowchick_v1.mdl
+models/player/w3_rider_v1/w3_rider_v1.mdl
+models/player/w3_tsnow_v1/w3_tsnow_v1.mdl
