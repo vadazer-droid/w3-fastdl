@@ -22,3 +22,4 @@ models/w3_chicken/v_w3_chicken_v2.mdl
 models/w3_chicken/p_w3_chicken.mdl
 models/player/w3_snowman_v3/w3_snowman_v3.mdl
 models/w3_chicken/w3_redchick_v1.mdl
+models/w3_chicken/w3_snowman_decor_v1.mdl
