@@ -30,4 +30,4 @@ models/w3_chicken/w3_purplechick_v1.mdl
 models/w3_chicken/w3_blackchick_v1.mdl
 models/w3_chicken/w3_giantchick_v1.mdl
 models/w3_chicken/w3_egg_v1.mdl
-models/player/w3_smallchick_v1/w3_smallchick_v1.mdl
+models/player/w3_smallchick_v2/w3_smallchick_v2.mdl
