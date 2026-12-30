@@ -20,6 +20,13 @@ sprites/mc_lethal4.spr
 sprites/star01.spr
 models/w3_chicken/v_w3_chicken_v2.mdl
 models/w3_chicken/p_w3_chicken.mdl
-models/player/w3_snowman_v4/w3_snowman_v4.mdl
 models/w3_chicken/w3_redchick_v1.mdl
 models/w3_chicken/w3_snowman_decor_v1.mdl
+models/player/w3_chickens_v1/w3_chickens_v1.mdl
+models/w3_chicken/w3_goldchick_v1.mdl
+models/w3_chicken/w3_greenchick_v1.mdl
+models/w3_chicken/w3_bluechick_v1.mdl
+models/w3_chicken/w3_purplechick_v1.mdl
+models/w3_chicken/w3_blackchick_v1.mdl
+models/w3_chicken/w3_giantchick_v1.mdl
+models/w3_chicken/w3_egg_v1.mdl
