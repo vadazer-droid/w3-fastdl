@@ -18,5 +18,5 @@ sound/lethal/xmas/deckhall.wav
 sprites/flare1.spr
 sprites/mc_lethal4.spr
 sprites/star01.spr
-models/w3_chicken/v_w3_chicken.mdl
+models/w3_chicken/v_w3_chicken_v2.mdl
 models/w3_chicken/p_w3_chicken.mdl
